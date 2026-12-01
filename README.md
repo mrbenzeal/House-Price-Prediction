@@ -37,8 +37,9 @@ Open `analysis.ipynb` from this folder for a guided and executable record of exp
 3. Deploy and verify the app loads the committed model and returns an output for a sample input.
 4. Record your actual live `.streamlit.app` URL below (never invent it).
 
-**Public repository:** _Add URL after publishing_  
-**Live Streamlit app:** _Add URL after deploying and testing_
+**Public repository:** [Link](https://github.com/mrbenzeal/House-Price-Prediction)  
+
+**Live Streamlit app:** [Link](https://house-price-prediction-by-mrbenzeal.streamlit.app) 
 
 ## Limitations and ethics
 Predictions are in USD and refer to historic block-group median housing values, not individual properties or current listings. Target values are capped near $500,000.
