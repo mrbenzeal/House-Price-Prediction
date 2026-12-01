@@ -1,0 +1,27 @@
+{
+  "dataset_rows": 20640,
+  "features": [
+    "MedInc",
+    "HouseAge",
+    "AveRooms",
+    "AveBedrms",
+    "Population",
+    "AveOccup",
+    "Latitude",
+    "Longitude"
+  ],
+  "selected_model": "ridge",
+  "evaluation": {
+    "linear_regression": {
+      "mae_100k_usd": 0.5332001304956565,
+      "r2": 0.575787706032451
+    },
+    "ridge": {
+      "mae_100k_usd": 0.5331379811394743,
+      "r2": 0.5760599032848371
+    }
+  },
+  "split": "80/20 holdout, random_state=42",
+  "target_units": "$100,000 units; multiplied by 100000 for app display",
+  "limitations": "California block-group median house value, not individual house sale prices; historical dataset; target top-coded near $500,000."
+}
