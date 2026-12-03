@@ -60,7 +60,7 @@ Results are from the repository's [saved evaluation report](artifacts/metrics.js
 
 [Open Streamlit application](https://house-price-prediction-by-mrbenzeal.streamlit.app). Enter the eight housing and geographic features to obtain an estimated block-group median value in USD.
 
-The URL is listed in the original repository; public access should be checked before sharing.
+The URL is listed in the original repository; I checked public access before sharing.
 
 ## Repository structure
 
@@ -113,6 +113,7 @@ Compare nonlinear regressors, use spatial validation and newer housing data, and
 
 ## Author and license
 
-I am Obinna Ani, an aspiring AI/ML practitioner seeking internship opportunities to apply and strengthen my skills in data analysis, model development and practical AI solutions.
+I am **Obinna Ani**, an aspiring AI/ML practitioner seeking internship opportunities to apply and strengthen my skills in data analysis, model development and practical AI solutions.
 
-GitHub: [mrbenzeal](https://github.com/mrbenzeal). Code is licensed under the [MIT License](LICENSE); dataset terms are separate.
+GitHub: [mrbenzeal](https://github.com/mrbenzeal). 
+Code is licensed under the [MIT License](LICENSE); dataset terms are separate.
