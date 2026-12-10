@@ -27,7 +27,8 @@ Estimating housing values consistently is difficult when demographic and geograp
 
 - Source: [California Housing (scikit-learn)](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.fetch_california_housing.html)
 - Records used: 20,640
-- Inputs and target: MedInc, HouseAge, AveRooms, AveBedrms, Population, AveOccup, Latitude and Longitude; target: median house value in $100,000 units.
+- Inputs: MedInc, HouseAge, AveRooms, AveBedrms, Population, AveOccup, Latitude and Longitude.
+- Target: median house value in $100,000 units.
 
 ## Technology stack
 
