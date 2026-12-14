@@ -112,6 +112,14 @@ Historical data, a target capped near $500,000, and aggregation at block-group l
 
 Compare nonlinear regressors, use spatial validation and newer housing data, and quantify uncertainty.
 
+##  :movie_camera: Video Demo
+- After a brief introduction, let's dive a little deeper into the project.
+- Here is the walkthrough of the California House Price project.
+
+https://github.com/user-attachments/assets/d02d9e81-b6a9-4fd5-886d-2e2d743772bc
+
+<p align="center">Video Demonstration</p>
+
 ## Author and license
 
 I am **Obinna Ani**, an aspiring AI/ML practitioner seeking internship opportunities to apply and strengthen my skills in data analysis, model development and practical AI solutions.
